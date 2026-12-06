@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-115CHFPV2C"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-115CHFPV2C');
+  </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Numerology &amp; Quintessence | The Evolution Lab Collective</title>
+  <meta name="description" content="A free Pythagorean numerology guide: Life Path, Expression, Soul Urge, Pinnacles, Challenges, Essence cycle and your chart quintessence. For reflection only.">
+  <link rel="canonical" href="https://emc.coach/numerology/">
+  <meta property="og:title" content="Numerology &amp; Quintessence | The Evolution Lab Collective">
+  <meta property="og:url" content="https://emc.coach/numerology/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://emc.coach/images/logo.jpg">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&amp;family=Jost:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css?v=20261117a">
+  <link rel="stylesheet" href="numerology.css?v=20261205a">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../"><svg class="mark" width="42" height="42" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 3 42 13.5v21L24 45 6 34.5v-21Z" fill="#44174E" stroke="#F4E7E1" stroke-width="1.6"/><ellipse cx="24" cy="24" rx="15" ry="6" fill="none" stroke="#E8A3AF" stroke-width="1.3" transform="rotate(30 24 24)"/><ellipse cx="24" cy="24" rx="15" ry="6" fill="none" stroke="#E8A3AF" stroke-width="1.3" transform="rotate(-30 24 24)"/><rect x="21" y="21" width="6" height="6" fill="#A34054"/></svg><span>The Evolution Lab Collective</span></a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="../#protocol">Protocol</a>
+        <a href="../#coaching">Coaching</a>
+        <a href="../#circle">Circle</a>
+        <a href="../#about">About</a>
+        <a href="../books/">Books</a>
+        <a href="../quizzes/">Quizzes</a>
+        <a href="../readings/">Tarot</a>
+        <a href="../numerology/">Numerology</a>
+        <a href="../hypnosis/">Hypnosis</a>
+        <a class="pill-light" href="https://calendly.com/evolutionlabcollective" target="_blank" rel="noopener">Book a conversation</a>
+      </nav>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav">Menu</button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Main, mobile">
+      <a href="../#protocol">Protocol</a>
+      <a href="../#coaching">Coaching</a>
+      <a href="../#circle">Circle</a>
+      <a href="../#about">About</a>
+      <a href="../books/">Books</a>
+      <a href="../quizzes/">Quizzes</a>
+        <a href="../readings/">Tarot</a>
+        <a href="../numerology/">Numerology</a>
+      <a href="../hypnosis/">Hypnosis</a>
+      <a href="https://calendly.com/evolutionlabcollective" target="_blank" rel="noopener">Book a conversation</a>
+    </nav>
+  </header>
+
+  <main id="main" class="subpage">
+    <div class="wrap narrow">
+      <span class="eyebrow">Fig. V &middot; Specimen No. 05</span>
+      <h1>Numerology &amp; Quintessence</h1>
+      <div data-disclaimer></div>
+      <p class="lead-in">A field guide to the numbers underneath your name and birth date. Enter them below to see your core numbers, the nine-year terrain of your Pinnacles and Challenges, your yearly Essence cycle, and the one theme your chart keeps returning to: its quintessence. Read it as a prompt for reflection, not a prediction.</p>
+
+      <form id="f" class="order" novalidate>
+        <div class="row">
+          <label>First name <input type="text" id="first" autocomplete="given-name" required></label>
+          <label>Middle name(s) <input type="text" id="middle" autocomplete="additional-name"></label>
+        </div>
+        <div class="row">
+          <label>Last name <input type="text" id="last" autocomplete="family-name" required></label>
+          <label>Birth date <input type="date" id="dob" required></label>
+        </div>
+        <label class="note">Use your full name as written on your birth certificate. This runs entirely in your browser. Nothing is sent or stored.</label>
+        <p class="warn err" id="err" role="alert" hidden></p>
+        <button class="btn" type="submit">Run the numbers</button>
+      </form>
+
+      <div id="out" hidden>
+        <span class="eyebrow">Result &middot; <span id="who"></span></span>
+
+        <h2>Quintessence</h2>
+        <div class="quint" id="quint"></div>
+
+        <h2>Core numbers</h2>
+        <div class="cards" id="core"></div>
+
+        <h2>Pinnacles &amp; Challenges</h2>
+        <p class="lead-in">Pinnacles describe the external terrain of each life era. Challenges name the internal friction you are calibrating during the same window.</p>
+        <div class="tablewrap"><table id="pin"></table></div>
+
+        <h2>Personal Year</h2>
+        <div class="cards" id="py"></div>
+
+        <h2>Personal Months</h2>
+        <p class="lead-in">Your next twelve months, each added to that year&rsquo;s Personal Year.</p>
+        <div class="tablewrap"><table id="pm"></table></div>
+
+        <h2>Essence cycle</h2>
+        <p class="lead-in">Each letter of your name takes a turn as the active letter, lasting as many years as its value. The Essence is the sum of the active letters, one from each name, for each year of your life.</p>
+        <div class="tablewrap"><table id="ess"></table></div>
+
+        <h2>Karmic lessons &amp; hidden passion</h2>
+        <div class="cards" id="kar"></div>
+
+        <h2>Keep your results</h2>
+        <div class="order share">
+          <label>Your email address <input type="email" id="mailto" autocomplete="email" placeholder="you@example.com"><small>This opens a pre-filled email in your own mail app, addressed to you. We never see or store your address or results.</small></label>
+          <p><button class="btn" type="button" id="emailBtn">Email me my results</button> <button class="btn btn-ghost" type="button" id="pdfBtn">Save as PDF / print</button></p>
+          <p class="form-msg" id="shareMsg" role="status" hidden></p>
+        </div>
+      </div>
+
+      <h2>How this works</h2>
+      <p>This guide uses Pythagorean numerology: A=1 through I=9, then the cycle repeats. Master numbers 11, 22 and 33 are kept when they appear in a core number. Quintessence has no single standard formula. Here it is the number that recurs most often across your Life Path, Birthday, Expression, Soul Urge, Personality and Maturity numbers, with ties shown honestly.</p>
+      <p>Want to go deeper? Try the <a href="../readings/tarot-draw.html">free tarot draw</a>, or book a conversation about what is underneath your next chapter.</p>
+      <p><a class="btn" href="https://calendly.com/evolutionlabcollective" target="_blank" rel="noopener">Book a conversation</a></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <h2>Your breakthrough doesn't need a perfect plan. <em>It needs a first honest conversation.</em></h2>
+      <div class="footer-actions">
+        <a class="pill-light" href="https://calendly.com/evolutionlabcollective" target="_blank" rel="noopener">Book a conversation</a>
+        <a href="mailto:evolutionlabcollective@gmail.com">evolutionlabcollective@gmail.com</a>
+        <a href="https://www.linkedin.com/in/ericamcampbell/" target="_blank" rel="noopener">LinkedIn</a>
+        <!-- Credential badge image: images/MCPC.png (links to the Credly credential) -->
+        <a class="badge-img" href="https://www.credly.com/badges/04d2c6a1-3e49-4cb1-a356-ef8c974ccd5c" target="_blank" rel="noopener"><img src="../images/MCPC.png" alt="M.C.P.C. Master Certified Professional Coach badge" width="110" loading="lazy"></a>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>&copy; <span id="year">2026</span> The Evolution Lab Collective</p>
+      <nav aria-label="Footer">
+        <a href="../#protocol">Protocol</a>
+        <a href="../#coaching">Coaching</a>
+        <a href="../#circle">Circle</a>
+        <a href="../#about">About</a>
+        <a href="../books/">Books</a>
+        <a href="../quizzes/">Quizzes</a>
+        <a href="../readings/">Tarot</a>
+        <a href="../numerology/">Numerology</a>
+        <a href="../hypnosis/">Hypnosis</a>
+        <a href="../#what-coaching-is">What coaching is</a>
+        <a href="../#policies">Privacy &amp; refunds</a>
+      </nav>
+      <!-- Add a privacy policy link here (recommended since the site uses Google Analytics) -->
+    </div>
+  </footer>
+
+  <script src="../disclaimer.js?v=20261020b"></script>
+  <script src="../script.js?v=20261019b" defer></script>
+  <script src="numerology.js?v=20261205a"></script>
+</body>
+</html>
